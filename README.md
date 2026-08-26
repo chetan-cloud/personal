@@ -1,6 +1,6 @@
 # Personal website
 
-A minimal black-and-white portfolio and photography gallery built with plain HTML, CSS, and JavaScript.
+A minimal black-and-white resume site and photography gallery built with plain HTML and CSS.
 
 ## Preview
 
@@ -14,16 +14,16 @@ Then visit `http://localhost:8000`.
 
 ## Add your photographs
 
-Place images in an `images/` folder. In `index.html`, replace a placeholder such as:
+Place images in an `images/` folder. In `photos/index.html`, replace a placeholder such as:
 
 ```html
-<div class="placeholder image-1" role="img" aria-label="..."></div>
+<div class="empty-photo">Photograph 01</div>
 ```
 
 with:
 
 ```html
-<img class="placeholder" src="images/photo-name.jpg" alt="Describe the photograph" />
+<img src="../images/photo-name.jpg" alt="Describe the photograph" />
 ```
 
 Update the title, year, biography, location, and contact email in `index.html`.
